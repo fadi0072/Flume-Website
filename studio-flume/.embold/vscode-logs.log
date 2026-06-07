@@ -1,0 +1,94 @@
+2025-08-21 02:13:45 info: Congratulations, your extension "Embold" is now active!
+2025-08-21 02:13:45 info: ************* init ****************
+2025-08-21 02:13:45 info: tempDirectory : /Users/Khurram/.cursor/extensions/embold-vscode.embold-0.3.1/temp
+2025-08-21 02:13:47 info: Extraction complete for source: /Users/Khurram/.cursor/extensions/embold-vscode.embold-0.3.1/resources/embold-scanner-archive.zip, destination: /Users/Khurram/.cursor/extensions/embold-vscode.embold-0.3.1/temp
+2025-08-21 02:13:47 info: Extension installed on machine OS : darwin
+2025-08-21 02:13:47 info: Fetched the issues from DB
+2025-08-21 02:13:47 info: Java version installed on machine : 
+openjdk version "17.0.11" 2024-04-16 LTS
+OpenJDK Runtime Environment Zulu17.50+19-CA (build 17.0.11+9-LTS)
+OpenJDK 64-Bit Server VM Zulu17.50+19-CA (build 17.0.11+9-LTS, mixed mode, sharing)
+
+2025-08-21 02:13:47 info: Java installed on machine.
+2025-08-21 02:13:48 info: Embold extension version response:{"hasSupport":false,"version":"0.2.1","changeNotes":"<div> <p>Release Date: 30 Apr, 2025 <br><span>Bug fixes and improvements.</span></p> </div>"}
+2025-08-21 02:13:48 info: Current installed embold extension version : 0.3.1
+2025-08-21 02:13:48 info: Latest embold extension version on marketplace : 0.2.1
+2025-08-21 02:13:48 info: Current extension version: 0.3.1
+2025-08-21 02:13:48 info: Stored extension version: 0.3.1
+2025-08-21 02:13:48 info: No new installation or upgrade detected. Skipping plugin activation tracking.
+2025-08-21 02:19:53 info: Row(s) deleted
+2025-08-21 02:19:55 info: Row(s) deleted
+2025-08-21 02:19:55 info: Row(s) deleted
+2025-08-21 02:19:55 info: Row(s) deleted
+2025-08-21 02:19:55 info: Row(s) deleted
+2025-08-21 02:19:55 info: Row(s) deleted
+2025-08-21 02:19:55 info: Row(s) deleted
+2025-08-21 02:19:55 info: Row(s) deleted
+2025-08-21 02:19:55 info: Row(s) deleted
+2025-08-21 02:19:55 info: Row(s) deleted
+2025-08-21 02:19:55 info: Row(s) deleted
+2025-08-21 02:19:55 info: Row(s) deleted
+2025-08-21 02:19:55 info: Row(s) deleted
+2025-08-21 02:19:55 info: Row(s) deleted
+2025-08-21 02:19:55 info: Row(s) deleted
+2025-08-21 02:19:55 info: Row(s) deleted
+2025-08-21 02:19:55 info: Row(s) deleted
+2025-08-21 02:19:55 info: Row(s) deleted
+2025-08-21 02:19:55 info: Row(s) deleted
+2025-08-21 02:19:55 info: Row(s) deleted
+2025-08-21 02:19:55 info: Row(s) deleted
+2025-08-21 02:19:55 info: Row(s) deleted
+2025-08-21 02:19:55 info: Row(s) deleted
+2025-08-21 02:19:55 info: Row(s) deleted
+2025-08-21 02:19:55 info: Row(s) deleted
+2025-08-21 02:19:55 info: Row(s) deleted
+2025-08-21 02:19:55 info: Row(s) deleted
+2025-08-21 02:19:55 info: Row(s) deleted
+2025-08-21 02:19:55 info: Row(s) deleted
+2025-08-21 02:19:55 info: Row(s) deleted
+2025-08-21 02:19:55 info: Row(s) deleted
+2025-08-21 02:19:55 info: Row(s) deleted
+2025-08-21 02:19:55 info: Row(s) deleted
+2025-08-21 02:19:55 info: Row(s) deleted
+2025-08-21 02:19:55 info: Row(s) deleted
+2025-08-21 02:19:55 info: Row(s) deleted
+2025-08-21 02:19:55 info: Row(s) deleted
+2025-08-21 02:19:55 info: Row(s) deleted
+2025-08-21 02:19:55 info: Row(s) deleted
+2025-08-21 02:19:55 info: Row(s) deleted
+2025-08-21 02:19:55 info: Row(s) deleted
+2025-08-21 02:19:55 info: Row(s) deleted
+2025-08-21 02:19:55 info: Row(s) deleted
+2025-08-21 02:19:55 info: Row(s) deleted
+2025-08-21 02:19:55 info: Row(s) deleted
+2025-08-21 02:20:53 info: Row(s) deleted
+2025-08-21 02:20:55 info: Row(s) deleted
+2025-08-21 02:52:10 info: Row(s) deleted
+2025-08-21 04:41:23 info: Row(s) deleted
+2025-08-21 04:41:23 info: Row(s) deleted
+2025-08-21 04:41:23 info: Row(s) deleted
+2025-08-21 04:41:23 info: Row(s) deleted
+2025-08-21 04:41:23 info: Row(s) deleted
+2025-08-21 04:41:23 info: Row(s) deleted
+2025-08-21 04:41:23 info: Row(s) deleted
+2025-08-21 04:41:23 info: Row(s) deleted
+2025-08-21 04:41:23 info: Row(s) deleted
+2025-08-21 22:14:35 info: Congratulations, your extension "Embold" is now active!
+2025-08-21 22:14:35 info: ************* init ****************
+2025-08-21 22:14:35 info: tempDirectory : /Users/Khurram/.cursor/extensions/embold-vscode.embold-0.3.1/temp
+2025-08-21 22:14:55 info: Extraction complete for source: /Users/Khurram/.cursor/extensions/embold-vscode.embold-0.3.1/resources/embold-scanner-archive.zip, destination: /Users/Khurram/.cursor/extensions/embold-vscode.embold-0.3.1/temp
+2025-08-21 22:14:55 info: Extension installed on machine OS : darwin
+2025-08-21 22:14:55 info: Fetched the issues from DB
+2025-08-21 22:14:55 info: Java version installed on machine : 
+openjdk version "17.0.11" 2024-04-16 LTS
+OpenJDK Runtime Environment Zulu17.50+19-CA (build 17.0.11+9-LTS)
+OpenJDK 64-Bit Server VM Zulu17.50+19-CA (build 17.0.11+9-LTS, mixed mode, sharing)
+
+2025-08-21 22:14:55 info: Java installed on machine.
+2025-08-21 22:14:56 info: Embold extension version response:{"hasSupport":false,"version":"0.2.1","changeNotes":"<div> <p>Release Date: 30 Apr, 2025 <br><span>Bug fixes and improvements.</span></p> </div>"}
+2025-08-21 22:14:56 info: Current installed embold extension version : 0.3.1
+2025-08-21 22:14:56 info: Latest embold extension version on marketplace : 0.2.1
+2025-08-21 22:14:56 info: Current extension version: 0.3.1
+2025-08-21 22:14:56 info: Stored extension version: 0.3.1
+2025-08-21 22:14:56 info: No new installation or upgrade detected. Skipping plugin activation tracking.
+2025-08-23 03:53:25 info: Row(s) deleted

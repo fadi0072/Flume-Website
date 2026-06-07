@@ -1,0 +1,63 @@
+.custome-container {
+    max-width: 900px;
+    margin: 2rem auto;
+    padding: 2rem;
+    background: rgba(30, 41, 59, 0.8);
+    border-radius: 12px;
+    box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.3);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+  }
+  
+  /* Custom styling for the content */
+  .custome-container h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #818cf8;
+    margin-bottom: 2rem;
+    text-align: center;
+    border-bottom: 2px solid #4f46e5;
+    padding-bottom: 1rem;
+  }
+  
+  .custome-container h2 {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #60a5fa;
+    margin-top: 2.5rem;
+    margin-bottom: 1rem;
+    padding-left: 0.75rem;
+    border-left: 4px solid #6366f1;
+    text-shadow: 0 2px 4px rgba(96, 165, 250, 0.3);
+  }
+  
+  .custome-container p {
+    font-size: 1.05rem;
+    line-height: 1.7;
+    margin-bottom: 1.5rem;
+    color: #cbd5e1;
+    padding: 0.5rem;
+    border-radius: 4px;
+    background: rgba(15, 23, 42, 0.3);
+  }
+  
+  .custome-container p:hover {
+    background: rgba(15, 23, 42, 0.5);
+    transition: background 0.3s ease;
+  }
+  
+  /* Responsive adjustments */
+  @media (max-width: 768px) {
+    .custome-containe {
+      padding: 1.5rem;
+      margin: 1rem;
+    }
+    
+    .custome-container h1 {
+      font-size: 2rem;
+    }
+    
+    .custome-container h2 {
+      font-size: 1.3rem;
+    }
+  }

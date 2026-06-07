@@ -1,0 +1,66 @@
+.about-grid-wrapper {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    grid-template-rows: repeat(6, 1fr);
+    gap: 15px;
+    margin: 0 auto;
+    max-width: 1200px;
+}
+
+.about-grid-wrapper .div1 {
+    grid-column: span 6 / span 6;
+    grid-row: span 3 / span 3;
+}
+
+.about-grid-wrapper .div2 {
+    grid-column: span 6 / span 6;
+    grid-row: span 3 / span 3;
+    grid-column-start: 7;
+}
+
+
+.about-grid-wrapper .div4 {
+    grid-column: span 6 / span 6;
+    grid-row: span 3 / span 3;
+    grid-column-start: 1;
+}
+
+.about-grid-wrapper .div5 {
+    grid-column: span 6 / span 6;
+    grid-row: span 3 / span 3;
+    grid-column-start: 7;
+}
+
+
+@media screen and (max-width: 1068px) {
+    .about-grid-wrapper {
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: auto;
+    }
+
+    .about-grid-wrapper .div1,
+    .about-grid-wrapper .div2,
+    .about-grid-wrapper .div4,
+    .about-grid-wrapper .div5 {
+        grid-column: auto;
+        grid-row: auto;
+        min-height: 100px;
+    }
+}
+
+
+@media screen and (max-width: 568px) {
+    .about-grid-wrapper {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto;
+    }
+
+    .about-grid-wrapper .div1,
+    .about-grid-wrapper .div2,
+    .about-grid-wrapper .div4,
+    .about-grid-wrapper .div5 {
+        grid-column: 1 / -1;
+        grid-row: auto;
+        min-height: 100px;
+    }
+}
